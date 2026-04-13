@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "shinylive.html",
+    "href": "shinylive.html",
+    "title": "Shiny Live Applications",
+    "section": "",
+    "text": "You’ve probably heard of regular Shiny apps – those need a live R server running somewhere to do the calculations. Shiny Live (people also call it Shinylive) flips that around. The whole app runs right inside your browser. No server needed.\nThat means you can take a Shiny app, turn it into a bunch of static files (HTML, CSS, JavaScript), and toss it on any basic web host. The user’s own computer does all the work."
+  },
+  {
+    "objectID": "shinylive.html#so-whats-shiny-live",
+    "href": "shinylive.html#so-whats-shiny-live",
+    "title": "Shiny Live Applications",
+    "section": "",
+    "text": "You’ve probably heard of regular Shiny apps – those need a live R server running somewhere to do the calculations. Shiny Live (people also call it Shinylive) flips that around. The whole app runs right inside your browser. No server needed.\nThat means you can take a Shiny app, turn it into a bunch of static files (HTML, CSS, JavaScript), and toss it on any basic web host. The user’s own computer does all the work."
+  },
+  {
+    "objectID": "shinylive.html#how-it-actually-works",
+    "href": "shinylive.html#how-it-actually-works",
+    "title": "Shiny Live Applications",
+    "section": "How It Actually Works",
+    "text": "How It Actually Works\nUnder the hood, Shiny Live uses something called WebAssembly – specifically a project called webR. It lets your R code execute in the browser like it would on a server, but locally.\nSo when someone opens your app, their browser downloads a small R environment, then runs the code right there. No back‑end server to manage, no scaling headaches."
+  },
+  {
+    "objectID": "shinylive.html#whats-cool-about-it",
+    "href": "shinylive.html#whats-cool-about-it",
+    "title": "Shiny Live Applications",
+    "section": "What’s Cool About It",
+    "text": "What’s Cool About It\n\nNo server hosting – you can put the app on GitHub Pages, Netlify, or even a regular web folder.\n\nStill interactive – sliders, plots, tables all update instantly.\n\nCheap to share – once the files are up, there’s no per‑user compute cost."
+  },
+  {
+    "objectID": "shinylive.html#when-would-you-use-this",
+    "href": "shinylive.html#when-would-you-use-this",
+    "title": "Shiny Live Applications",
+    "section": "When Would You Use This?",
+    "text": "When Would You Use This?\nHonestly, it’s great for certain situations:\n\nTeaching examples – students can open the app and play with it without you maintaining a server.\n\nLightweight dashboards – not huge datasets, but perfect for showing trends or letting people filter.\n\nPublic data demos – you want anyone to click a link and see the app work, no login, no server setup."
+  },
+  {
+    "objectID": "shinylive.html#regular-shiny-vs.-shiny-live-a-quick-comparison",
+    "href": "shinylive.html#regular-shiny-vs.-shiny-live-a-quick-comparison",
+    "title": "Shiny Live Applications",
+    "section": "Regular Shiny vs. Shiny Live – A Quick Comparison",
+    "text": "Regular Shiny vs. Shiny Live – A Quick Comparison\n\n\n\n\n\n\n\n\n\nRegular Shiny\nShiny Live\n\n\n\n\nServer needed?\nYes, always running\nNo, all client‑side\n\n\nWhere does the work happen?\nOn the server\nIn the user’s browser\n\n\nDeployment\nRequires a Shiny server (Posit Connect, Shiny Server, etc.)\nAny static web host (GitHub Pages, S3, etc.)\n\n\nSetup\nTakes a bit more work\nSimpler – just upload files"
+  },
+  {
+    "objectID": "shinylive.html#using-it-with-quarto",
+    "href": "shinylive.html#using-it-with-quarto",
+    "title": "Shiny Live Applications",
+    "section": "Using It with Quarto",
+    "text": "Using It with Quarto\nQuarto plays really nicely with Shiny Live. There’s an extension (called shinylive) that lets you embed live Shiny apps right inside your .qmd documents. You write the app code in a code chunk, and Quarto handles turning it into a working app on your website.\nIt’s pretty slick for making tutorials or reports that actually let people interact with the data."
+  },
+  {
+    "objectID": "shinylive.html#a-few-downsides-nothings-perfect",
+    "href": "shinylive.html#a-few-downsides-nothings-perfect",
+    "title": "Shiny Live Applications",
+    "section": "A Few Downsides (Nothing’s Perfect)",
+    "text": "A Few Downsides (Nothing’s Perfect)\nBecause everything runs in the browser, there are trade‑offs:\n\nIf the user has an old or slow device, the app might feel sluggish.\n\nBig computations or large datasets can be a problem – you’re limited by the browser’s memory.\n\nFirst load takes a bit longer because the browser has to download the R runtime (webR) and any packages.\n\nBut for small to medium‑sized apps, it works great."
+  },
+  {
+    "objectID": "shinylive.html#wrapping-up",
+    "href": "shinylive.html#wrapping-up",
+    "title": "Shiny Live Applications",
+    "section": "Wrapping Up",
+    "text": "Wrapping Up\nShiny Live makes it a lot easier to share interactive R apps without worrying about servers or hosting costs. It’s not a replacement for every use case, but for teaching, demos, and lightweight dashboards, it’s a solid choice.\nHere’s a video walk through if you want to see it in action:\nhttps://youtu.be/yAIvQrjlvbU?si=r9st5nBSTL0pQDAY"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Isabelle Garza",
+    "section": "",
+    "text": "I am currently a student at Cal Poly Pomona pursuing a degree in Data Science with a focus on marketing analytics. I have experience working with R, Quarto, and Python to perform data cleaning, build regression models, and create insightful visualizations. My recent coursework and projects have involved analyzing customer behavior trends and developing predictive models to support data-driven marketing decisions.\nAt the moment, I am enrolled in two upper-division courses: Marketing Research and Market Analysis and Control (IBM 3202). These courses emphasize practical approaches to understanding markets, including demand estimation, sales forecasting, competitive positioning, and strategic decision-making. A strong focus is placed on applying statistical and computational tools to real-world marketing problems using modern analytical software.\n\nEducation\nBachelor’s degree at Cal Poly Pomona\n\n\nExperience\nI previously worked as a research assistant on a campus-based project that analyzed consumer purchasing patterns for local businesses. In this role, I was responsible for cleaning and organizing datasets, conducting exploratory data analysis, and presenting findings through dashboards and reports to support marketing strategy development."
+  },
+  {
+    "objectID": "shinyapps.html",
+    "href": "shinyapps.html",
+    "title": "Getting Started with Shiny",
+    "section": "",
+    "text": "So Shiny is this R package that lets you build interactive web stuff without needing to be a front‑end expert. You know, dashboards, little tools, data explorers – things people can click around in instead of just looking at a static PDF.\nIt’s pretty handy if you want to share your analysis with colleagues who aren’t R users. They just open a link and start playing with the data."
+  },
+  {
+    "objectID": "shinyapps.html#overview",
+    "href": "shinyapps.html#overview",
+    "title": "Getting Started with Shiny",
+    "section": "",
+    "text": "So Shiny is this R package that lets you build interactive web stuff without needing to be a front‑end expert. You know, dashboards, little tools, data explorers – things people can click around in instead of just looking at a static PDF.\nIt’s pretty handy if you want to share your analysis with colleagues who aren’t R users. They just open a link and start playing with the data."
+  },
+  {
+    "objectID": "shinyapps.html#how-it-works",
+    "href": "shinyapps.html#how-it-works",
+    "title": "Getting Started with Shiny",
+    "section": "How It Works",
+    "text": "How It Works\nEvery Shiny app has two main pieces:\n\nThe User Interface\nThis is what people see – the sliders, dropdowns, buttons, and the charts or tables that show up. It’s all the visual stuff.\n\n\nThe Server\nThis is where the actual work happens. You write R code that takes whatever the user clicked or typed, does some calculations, and then sends back the results.\nThe magic part is that Shiny is reactive. That means whenever someone changes an input (like moving a slider), the outputs update automatically. You don’t have to refresh the page or write extra code to make that happen."
+  },
+  {
+    "objectID": "shinyapps.html#what-makes-shiny-cool",
+    "href": "shinyapps.html#what-makes-shiny-cool",
+    "title": "Getting Started with Shiny",
+    "section": "What Makes Shiny Cool",
+    "text": "What Makes Shiny Cool\n\nYou can make interactive charts really fast\n\nUpdates happen in real time\n\nIt’s all R – no need to learn JavaScript or CSS deeply\n\nWorks great for sharing results with non‑technical people"
+  },
+  {
+    "objectID": "shinyapps.html#why-bother-learning-it",
+    "href": "shinyapps.html#why-bother-learning-it",
+    "title": "Getting Started with Shiny",
+    "section": "Why Bother Learning It?",
+    "text": "Why Bother Learning It?\nHonestly, static reports get boring. You send someone a PDF, they look at it once, and that’s it. With Shiny, you let them filter, zoom, and explore on their own. They ask better questions because they can actually play with the numbers.\nIt’s become pretty standard in data science and research for that reason. If you work with messy or complex datasets, Shiny makes it easier for others to make sense of them."
+  },
+  {
+    "objectID": "shinyapps.html#things-people-use-shiny-for",
+    "href": "shinyapps.html#things-people-use-shiny-for",
+    "title": "Getting Started with Shiny",
+    "section": "Things People Use Shiny For",
+    "text": "Things People Use Shiny For\n\nInternal dashboards for business metrics\n\nExploratory tools for research data\n\nDecision support (like what‑if scenarios)\n\nTeaching – students can tweak parameters and see results change live"
+  },
+  {
+    "objectID": "shinyapps.html#wrapping-up",
+    "href": "shinyapps.html#wrapping-up",
+    "title": "Getting Started with Shiny",
+    "section": "Wrapping Up",
+    "text": "Wrapping Up\nShiny is a practical way to turn your R code into something people can actually use, not just read. It lowers the barrier for non‑programmers to interact with your work. Plus it’s kind of fun to build."
+  },
+  {
+    "objectID": "shinyapps.html#video-tutorials",
+    "href": "shinyapps.html#video-tutorials",
+    "title": "Getting Started with Shiny",
+    "section": "Video Tutorials",
+    "text": "Video Tutorials\nHere are a couple of walkthroughs I found helpful:\n\nShiny for beginners (first video)\n\nAnother good intro"
+  }
+]
